@@ -44,7 +44,7 @@ ai/
 {
   "subjects": [
     { "id": "digital-tech-career", "title": "เทคโนโลยีดิจิทัลกับการประกอบอาชีพ", "file": "digital-tech-career-exam.json" },
-    { "id": "sart-phraracha", "title": "ศาสตร์พระราชา แนวคิดการพัฒนา และการศึกษา", "file": "sart-phraracha-exam.json" },
+    { "id": "sart-phraracha", "title": "หลักปรัชญาของเศรษฐกิจพอเพียงเพื่อการดำเนินชีวิต", "file": "sart-phraracha-exam.json" },
     { "id": "my-subject", "title": "ชื่อวิชาที่จะแสดงในหน้าเลือกวิชา", "file": "my-subject-exam.json" }
   ]
 }
